@@ -1,0 +1,14 @@
+PASS health version
+PASS static HTML/CSS/JS
+PASS security header
+PASS pinned numpy/scipy
+PASS baseline LP 80%
+PASS reservation
+PASS session isolation
+PASS other session cannot dispatch
+PASS dispatch and processing
+PASS return receipt
+PASS credit once
+PASS hash chain
+PASS invalid origin rejected
+PASS reset isolated

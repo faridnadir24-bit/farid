@@ -1,0 +1,1 @@
+Screenshot dan log sebelumnya adalah bukti historis v0.1, bukan versi perbaikan v0.2. Ambil ulang screenshot sesudah E2E dan deployment lulus. Jangan memasukkan screenshot lama sebagai dokumentasi versi terbaru pada Lampiran K/L.

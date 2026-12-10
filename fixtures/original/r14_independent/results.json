@@ -1,0 +1,314 @@
+{
+  "scenario_parameters": {
+    "cap_t_per_ha": 1.754,
+    "budget_NPK_kg_per_ha": [
+      10,
+      2,
+      20
+    ],
+    "recovery_matrix": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.23515624999999998,
+        0.0,
+        0.914859754922739
+      ],
+      [
+        0.78,
+        0.0,
+        0.21
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "treatment": "T0",
+      "NPK_kg_per_t": [
+        8.8,
+        0.6,
+        23.5
+      ],
+      "old_loss": [
+        9.155989162166538,
+        1.0,
+        28.484848484848488
+      ],
+      "old_feasible": false,
+      "local_linear": 0.851063829787234,
+      "local_mix": 1.6172998002896968,
+      "local_allocation": [
+        0.0,
+        0.877,
+        0.7402998002896968
+      ],
+      "local_robust_loss": [
+        7.7522924211936965,
+        0.6315032815231403,
+        14.873417721518987
+      ],
+      "local_robust_feasible": true
+    },
+    {
+      "treatment": "T1",
+      "NPK_kg_per_t": [
+        6.3,
+        0.7000000000000001,
+        29.900000000000002
+      ],
+      "old_loss": [
+        6.554855877460135,
+        1.1666666666666667,
+        36.24242424242424
+      ],
+      "old_feasible": false,
+      "local_linear": 0.6688963210702341,
+      "local_mix": 1.398348467697149,
+      "local_allocation": [
+        0.0,
+        0.877,
+        0.5213484676971488
+      ],
+      "local_robust_loss": [
+        5.549936619718214,
+        0.7367538284436638,
+        18.924050632911392
+      ],
+      "local_robust_feasible": true
+    },
+    {
+      "treatment": "T2",
+      "NPK_kg_per_t": [
+        8.7,
+        0.8,
+        29.8
+      ],
+      "old_loss": [
+        9.05194383077828,
+        1.3333333333333335,
+        36.121212121212125
+      ],
+      "old_feasible": false,
+      "local_linear": 0.6711409395973155,
+      "local_mix": 1.401046326503737,
+      "local_allocation": [
+        0.0,
+        0.877,
+        0.524046326503737
+      ],
+      "local_robust_loss": [
+        7.664198189134675,
+        0.842004375364187,
+        18.860759493670887
+      ],
+      "local_robust_feasible": true
+    },
+    {
+      "treatment": "T3",
+      "NPK_kg_per_t": [
+        8.7,
+        0.7000000000000001,
+        31.6
+      ],
+      "old_loss": [
+        9.05194383077828,
+        1.1666666666666667,
+        38.303030303030305
+      ],
+      "old_feasible": false,
+      "local_linear": 0.6329113924050632,
+      "local_mix": 1.355097351513049,
+      "local_allocation": [
+        0.0,
+        0.877,
+        0.4780973515130492
+      ],
+      "local_robust_loss": [
+        7.664198189134675,
+        0.7367538284436638,
+        20.0
+      ],
+      "local_robust_feasible": true
+    },
+    {
+      "treatment": "T4",
+      "NPK_kg_per_t": [
+        9.0,
+        1.2,
+        31.099999999999998
+      ],
+      "old_loss": [
+        9.36407982494305,
+        2.0,
+        37.696969696969695
+      ],
+      "old_feasible": false,
+      "local_linear": 0.6430868167202572,
+      "local_mix": 1.367327428814965,
+      "local_allocation": [
+        0.0,
+        0.877,
+        0.4903274288149651
+      ],
+      "local_robust_loss": [
+        7.928480885311734,
+        1.2630065630462806,
+        19.683544303797465
+      ],
+      "local_robust_feasible": true
+    },
+    {
+      "treatment": "T5",
+      "NPK_kg_per_t": [
+        7.199999999999999,
+        0.8999999999999999,
+        28.3
+      ],
+      "old_loss": [
+        7.491263859954438,
+        1.5,
+        34.303030303030305
+      ],
+      "old_feasible": false,
+      "local_linear": 0.7067137809187279,
+      "local_mix": 1.4438021453996654,
+      "local_allocation": [
+        0.0,
+        0.877,
+        0.5668021453996654
+      ],
+      "local_robust_loss": [
+        6.342784708249386,
+        0.9472549222847103,
+        17.91139240506329
+      ],
+      "local_robust_feasible": true
+    }
+  ],
+  "policy": {
+    "old_nominal": {
+      "allocation": [
+        0.3699172830966698,
+        0.4197493835699969,
+        0.877
+      ],
+      "throughput": 1.6666666666666667,
+      "violation": 1.0,
+      "K_quantiles": [
+        26.823754797960344,
+        36.45369205450251,
+        42.67909005239432
+      ],
+      "residual": 0.0
+    },
+    "old_delivery_robust": {
+      "allocation": [
+        0.0,
+        0.8565146735493738,
+        0.8101519931172929
+      ],
+      "throughput": 1.6666666666666667,
+      "violation": 0.95218,
+      "K_quantiles": [
+        18.448447358926725,
+        27.322341995278407,
+        36.183895058995326
+      ],
+      "residual": 0.0
+    },
+    "local_six_case_robust": {
+      "allocation": [
+        0.0,
+        0.877,
+        0.17550546920523377
+      ],
+      "throughput": 1.0525054692052338,
+      "violation": 0.0,
+      "K_quantiles": [
+        6.307909622640092,
+        12.144665590749351,
+        18.886594534015448
+      ],
+      "residual": 0.0
+    },
+    "local_box_robust": {
+      "allocation": [
+        0.0,
+        0.877,
+        0.17550546920523377
+      ],
+      "throughput": 1.0525054692052338,
+      "violation": 0.0,
+      "K_quantiles": [
+        6.307909622640092,
+        12.144665590749351,
+        18.886594534015448
+      ],
+      "residual": 0.0
+    },
+    "no_return_robust": {
+      "allocation": [
+        0.6329113924050632,
+        0.0,
+        0.0
+      ],
+      "throughput": 0.6329113924050632,
+      "violation": 0.0,
+      "K_quantiles": [
+        14.873417721518985,
+        18.924050632911392,
+        20.0
+      ],
+      "residual": 0.0
+    }
+  },
+  "stress": {
+    "old_nominal": {
+      "zero_delivery_max_K": 52.66666666666667,
+      "plus20pct_any_violation": true
+    },
+    "old_delivery_robust": {
+      "zero_delivery_max_K": 52.66666666666667,
+      "plus20pct_any_violation": true
+    },
+    "local_six_case_robust": {
+      "zero_delivery_max_K": 33.25917282688539,
+      "plus20pct_any_violation": true
+    },
+    "local_box_robust": {
+      "zero_delivery_max_K": 33.25917282688539,
+      "plus20pct_any_violation": true
+    },
+    "no_return_robust": {
+      "zero_delivery_max_K": 20.0,
+      "plus20pct_any_violation": true
+    }
+  },
+  "Pati_negative_count": 9,
+  "climate": {
+    "prediction_reduction_pct": 45,
+    "observed_AWD_reduction_pct": 35,
+    "observed_AWDS_reduction_pct": 38,
+    "error_AWD_pp": 10,
+    "error_AWDS_pp": 7,
+    "prediction_to_observed_AWD_emissions_ratio": 0.8461538461538461
+  },
+  "fertilizer_mass_equivalent_kg_per_t_input_min": [
+    2.2324532062215634,
+    0.0,
+    18.808941079550518
+  ],
+  "fertilizer_mass_equivalent_kg_per_t_input_max": [
+    3.1892188660308043,
+    0.0,
+    25.29202289845942
+  ],
+  "fertilizer_grades_elemental": [
+    0.46,
+    0.1571136542505645,
+    0.4980907813103797
+  ]
+}

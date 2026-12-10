@@ -1,0 +1,283 @@
+{
+  "delay_table": {
+    "10": {
+      "0": {
+        "total": 0.977,
+        "peak_K": 10.59024691190012,
+        "end_K": 10.05936691190012,
+        "book_K": 10.05936691190012,
+        "dispatches": 10,
+        "outstanding_returns": 0,
+        "violates": false
+      },
+      "1": {
+        "total": 0.977,
+        "peak_K": 10.59024691190012,
+        "end_K": 10.59024691190012,
+        "book_K": 10.59024691190012,
+        "dispatches": 10,
+        "outstanding_returns": 1,
+        "violates": false
+      },
+      "7": {
+        "total": 0.8524777335865208,
+        "peak_K": 20.0,
+        "end_K": 20.0,
+        "book_K": 20.0,
+        "dispatches": 10,
+        "outstanding_returns": 7,
+        "violates": false
+      },
+      "30": {
+        "total": 0.6329113924050632,
+        "peak_K": 20.0,
+        "end_K": 20.0,
+        "book_K": 20.0,
+        "dispatches": 7,
+        "outstanding_returns": 7,
+        "violates": false
+      },
+      "60": {
+        "total": 0.6329113924050632,
+        "peak_K": 20.0,
+        "end_K": 20.0,
+        "book_K": 20.0,
+        "dispatches": 7,
+        "outstanding_returns": 7,
+        "violates": false
+      }
+    },
+    "30": {
+      "0": {
+        "total": 1.3550973514735722,
+        "peak_K": 20.000000000000004,
+        "end_K": 19.999999998962092,
+        "book_K": 19.999999998962092,
+        "dispatches": 25,
+        "outstanding_returns": 0,
+        "violates": false
+      },
+      "1": {
+        "total": 1.3550973514735722,
+        "peak_K": 20.000000000000004,
+        "end_K": 19.999999998962092,
+        "book_K": 19.999999998962092,
+        "dispatches": 25,
+        "outstanding_returns": 0,
+        "violates": false
+      },
+      "7": {
+        "total": 1.3508119921256307,
+        "peak_K": 20.000000000000004,
+        "end_K": 19.999999999999996,
+        "book_K": 19.999999999999996,
+        "dispatches": 30,
+        "outstanding_returns": 7,
+        "violates": false
+      },
+      "30": {
+        "total": 0.6329113924050632,
+        "peak_K": 20.0,
+        "end_K": 20.0,
+        "book_K": 20.0,
+        "dispatches": 7,
+        "outstanding_returns": 7,
+        "violates": false
+      },
+      "60": {
+        "total": 0.6329113924050632,
+        "peak_K": 20.0,
+        "end_K": 20.0,
+        "book_K": 20.0,
+        "dispatches": 7,
+        "outstanding_returns": 7,
+        "violates": false
+      }
+    },
+    "60": {
+      "0": {
+        "total": 1.3550973514735722,
+        "peak_K": 20.000000000000004,
+        "end_K": 19.999999998962092,
+        "book_K": 19.999999998962092,
+        "dispatches": 25,
+        "outstanding_returns": 0,
+        "violates": false
+      },
+      "1": {
+        "total": 1.3550973514735722,
+        "peak_K": 20.000000000000004,
+        "end_K": 19.999999998962092,
+        "book_K": 19.999999998962092,
+        "dispatches": 25,
+        "outstanding_returns": 0,
+        "violates": false
+      },
+      "7": {
+        "total": 1.3550955456645608,
+        "peak_K": 20.000000000000004,
+        "end_K": 19.999999999999996,
+        "book_K": 19.999999999999996,
+        "dispatches": 60,
+        "outstanding_returns": 7,
+        "violates": false
+      },
+      "30": {
+        "total": 1.096131521479868,
+        "peak_K": 20.0,
+        "end_K": 20.0,
+        "book_K": 20.0,
+        "dispatches": 14,
+        "outstanding_returns": 7,
+        "violates": false
+      },
+      "60": {
+        "total": 0.6329113924050632,
+        "peak_K": 20.0,
+        "end_K": 20.0,
+        "book_K": 20.0,
+        "dispatches": 7,
+        "outstanding_returns": 7,
+        "violates": false
+      }
+    }
+  },
+  "delivery_table": {
+    "0": {
+      "total": 0.6329113924050632,
+      "peak_K": 20.0,
+      "end_K": 20.0,
+      "book_K": 20.0,
+      "dispatches": 7,
+      "outstanding_returns": 0,
+      "violates": false
+    },
+    "0.5": {
+      "total": 1.0515326995250294,
+      "peak_K": 20.000000000000004,
+      "end_K": 20.0,
+      "book_K": 20.0,
+      "dispatches": 30,
+      "outstanding_returns": 7,
+      "violates": false
+    },
+    "0.8": {
+      "total": 1.3508119921256307,
+      "peak_K": 20.000000000000004,
+      "end_K": 19.999999999999996,
+      "book_K": 19.999999999999996,
+      "dispatches": 30,
+      "outstanding_returns": 7,
+      "violates": false
+    },
+    "1": {
+      "total": 1.5712598399168702,
+      "peak_K": 20.000000000000004,
+      "end_K": 20.0,
+      "book_K": 20.0,
+      "dispatches": 30,
+      "outstanding_returns": 7,
+      "violates": false
+    }
+  },
+  "misestimated": {
+    "total": 1.3508119921256307,
+    "peak_K": 28.537131790233996,
+    "end_K": 28.537131790233996,
+    "book_K": 19.999999999999996,
+    "dispatches": 30,
+    "outstanding_returns": 7,
+    "violates": true
+  },
+  "adjusted": {
+    "total": 1.2202801474041518,
+    "peak_K": 20.000000000000004,
+    "end_K": 19.999999999999996,
+    "book_K": 19.999999999999996,
+    "dispatches": 26,
+    "outstanding_returns": 6,
+    "violates": false
+  },
+  "min_batch": {
+    "0": {
+      "total": 1.3508119921256307,
+      "peak_K": 20.000000000000004,
+      "end_K": 19.999999999999996,
+      "book_K": 19.999999999999996,
+      "dispatches": 30,
+      "outstanding_returns": 7,
+      "violates": false
+    },
+    "0.02": {
+      "total": 1.3385883438481694,
+      "peak_K": 20.000000000000004,
+      "end_K": 19.709281387934467,
+      "book_K": 19.709281387934467,
+      "dispatches": 20,
+      "outstanding_returns": 1,
+      "violates": false
+    },
+    "0.05": {
+      "total": 0.8524777335865207,
+      "peak_K": 20.0,
+      "end_K": 7.222485800963348,
+      "book_K": 7.222485800963348,
+      "dispatches": 9,
+      "outstanding_returns": 0,
+      "violates": false
+    },
+    "0.1": {
+      "total": 0.7999999999999999,
+      "peak_K": 19.807234539555317,
+      "end_K": 6.777876316442526,
+      "book_K": 6.777876316442526,
+      "dispatches": 8,
+      "outstanding_returns": 0,
+      "violates": false
+    }
+  },
+  "duplicate_replay": {
+    "total": 1.3508119921256307,
+    "peak_K": 20.000000000000004,
+    "end_K": 19.999999999999996,
+    "book_K": 19.999999999999996,
+    "dispatches": 30,
+    "outstanding_returns": 7,
+    "violates": false
+  },
+  "min_batch_skip_small": {
+    "0.02": {
+      "total": 1.3385883438481694,
+      "peak_K": 20.000000000000004,
+      "end_K": 19.709281387934467,
+      "book_K": 19.709281387934467,
+      "dispatches": 20,
+      "outstanding_returns": 1,
+      "violates": false
+    },
+    "0.05": {
+      "total": 1.3157614529657868,
+      "peak_K": 20.000000000000004,
+      "end_K": 19.40277072390752,
+      "book_K": 19.40277072390752,
+      "dispatches": 16,
+      "outstanding_returns": 0,
+      "violates": false
+    },
+    "0.1": {
+      "total": 1.2,
+      "peak_K": 19.807234539555317,
+      "end_K": 17.294356316442528,
+      "book_K": 17.294356316442528,
+      "dispatches": 12,
+      "outstanding_returns": 0,
+      "violates": false
+    }
+  },
+  "counterexamples": {
+    "duplicate_credit_true_debt": 20.792,
+    "duplicate_credit_book_debt": 19.792,
+    "concurrent_true_debt": 21.792,
+    "individual_debt": 19.896
+  }
+}

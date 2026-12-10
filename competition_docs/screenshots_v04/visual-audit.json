@@ -1,0 +1,223 @@
+{
+  "screenshots": 20,
+  "results": [
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/dashboard",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/data",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/calc",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/optimize",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/ledger",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/risk",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/evidence",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/roadmap",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "desktop",
+      "route": "/about",
+      "document_width": 1440,
+      "document_scroll_width": 1440,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [
+        {
+          "alt": "Logo STT Wastukancana",
+          "loaded": true
+        },
+        {
+          "alt": "Logo Politeknik Bhakti Asih Purwakarta",
+          "loaded": true
+        }
+      ],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/dashboard",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/data",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/calc",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/optimize",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/ledger",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/risk",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/evidence",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/roadmap",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [],
+      "console_errors_so_far": 0
+    },
+    {
+      "viewport": "mobile",
+      "route": "/about",
+      "document_width": 390,
+      "document_scroll_width": 390,
+      "horizontal_overflow": false,
+      "h1_count": 1,
+      "image_assets": [
+        {
+          "alt": "Logo STT Wastukancana",
+          "loaded": true
+        },
+        {
+          "alt": "Logo Politeknik Bhakti Asih Purwakarta",
+          "loaded": true
+        }
+      ],
+      "console_errors_so_far": 0
+    }
+  ]
+}

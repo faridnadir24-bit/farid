@@ -1,0 +1,208 @@
+.....FFFF............................................................... [ 86%]
+...........                                                              [100%]
+=================================== FAILURES ===================================
+_______________ test_all_pages_no_errors_and_no_mobile_overflow ________________
+
+server = 'http://127.0.0.1:50881'
+browser = <Browser type=<BrowserType name=chromium executable_path=/home/oai/.cache/ms-playwright/chromium-1200/chrome-linux64/chrome> version=144.0.7559.96>
+
+    def test_all_pages_no_errors_and_no_mobile_overflow(server, browser):
+        ctx = browser.new_context(viewport={"width": 390, "height": 844}, is_mobile=True); pg = ctx.new_page(); errs = []
+        pg.on("console", lambda m: errs.append(m.text) if m.type == "error" else None); pg.on("pageerror", lambda e: errs.append(str(e)))
+        for r in ROUTES:
+>           pg.goto(f"{server}/#{r}"); pg.wait_for_timeout(900)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_e2e.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py:9050: in goto
+    self._sync(
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py:153: in goto
+    await self._channel.send(
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7fb7e3109a90>
+cb = <function Channel.send.<locals>.<lambda> at 0x7fb7e0f5dc60>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        st: List[inspect.FrameInfo] = getattr(
+            task, "__pw_stack__", None
+        ) or inspect.stack(0)
+    
+        parsed_st = _extract_stack_trace_information_from_stack(st, is_internal, title)
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:50881/#/
+E           Call log:
+E             - navigating to "http://127.0.0.1:50881/#/", waiting until "load"
+
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py:559: Error
+___________________________ test_keyboard_navigation ___________________________
+
+server = 'http://127.0.0.1:50881'
+browser = <Browser type=<BrowserType name=chromium executable_path=/home/oai/.cache/ms-playwright/chromium-1200/chrome-linux64/chrome> version=144.0.7559.96>
+
+    def test_keyboard_navigation(server, browser):
+>       pg = browser.new_page(); pg.goto(server + "/#/"); pg.wait_for_timeout(500)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_e2e.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py:9050: in goto
+    self._sync(
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py:153: in goto
+    await self._channel.send(
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7fb7e3109a90>
+cb = <function Channel.send.<locals>.<lambda> at 0x7fb7e1de8ea0>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        st: List[inspect.FrameInfo] = getattr(
+            task, "__pw_stack__", None
+        ) or inspect.stack(0)
+    
+        parsed_st = _extract_stack_trace_information_from_stack(st, is_internal, title)
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:50881/#/
+E           Call log:
+E             - navigating to "http://127.0.0.1:50881/#/", waiting until "load"
+
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py:559: Error
+__________________________ test_calculator_recomputes __________________________
+
+server = 'http://127.0.0.1:50881'
+browser = <Browser type=<BrowserType name=chromium executable_path=/home/oai/.cache/ms-playwright/chromium-1200/chrome-linux64/chrome> version=144.0.7559.96>
+
+    def test_calculator_recomputes(server, browser):
+>       pg = browser.new_page(); pg.goto(server + "/#/calc"); pg.wait_for_selector("#res table")
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_e2e.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py:9050: in goto
+    self._sync(
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py:153: in goto
+    await self._channel.send(
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7fb7e3109a90>
+cb = <function Channel.send.<locals>.<lambda> at 0x7fb7e1f218a0>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        st: List[inspect.FrameInfo] = getattr(
+            task, "__pw_stack__", None
+        ) or inspect.stack(0)
+    
+        parsed_st = _extract_stack_trace_information_from_stack(st, is_internal, title)
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:50881/#/calc
+E           Call log:
+E             - navigating to "http://127.0.0.1:50881/#/calc", waiting until "load"
+
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py:559: Error
+______________________ test_ledger_ui_rejects_over_budget ______________________
+
+server = 'http://127.0.0.1:50881'
+browser = <Browser type=<BrowserType name=chromium executable_path=/home/oai/.cache/ms-playwright/chromium-1200/chrome-linux64/chrome> version=144.0.7559.96>
+
+    def test_ledger_ui_rejects_over_budget(server, browser):
+>       pg = browser.new_page(); pg.goto(server + "/#/ledger"); pg.wait_for_selector("#rq")
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_e2e.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py:9050: in goto
+    self._sync(
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_page.py:552: in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py:153: in goto
+    await self._channel.send(
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <playwright._impl._connection.Connection object at 0x7fb7e3109a90>
+cb = <function Channel.send.<locals>.<lambda> at 0x7fb7e1e3af20>
+is_internal = False, title = None
+
+    async def wrap_api_call(
+        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None
+    ) -> Any:
+        if self._api_zone.get():
+            return await cb()
+        task = asyncio.current_task(self._loop)
+        st: List[inspect.FrameInfo] = getattr(
+            task, "__pw_stack__", None
+        ) or inspect.stack(0)
+    
+        parsed_st = _extract_stack_trace_information_from_stack(st, is_internal, title)
+        self._api_zone.set(parsed_st)
+        try:
+            return await cb()
+        except Exception as error:
+>           raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E           playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:50881/#/ledger
+E           Call log:
+E             - navigating to "http://127.0.0.1:50881/#/ledger", waiting until "load"
+
+/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py:559: Error
+=========================== short test summary info ============================
+FAILED tests/test_e2e.py::test_all_pages_no_errors_and_no_mobile_overflow - playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:50881/#/
+Call log:
+  - navigating to "http://127.0.0.1:50881/#/", waiting until "load"
+FAILED tests/test_e2e.py::test_keyboard_navigation - playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:50881/#/
+Call log:
+  - navigating to "http://127.0.0.1:50881/#/", waiting until "load"
+FAILED tests/test_e2e.py::test_calculator_recomputes - playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:50881/#/calc
+Call log:
+  - navigating to "http://127.0.0.1:50881/#/calc", waiting until "load"
+FAILED tests/test_e2e.py::test_ledger_ui_rejects_over_budget - playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:50881/#/ledger
+Call log:
+  - navigating to "http://127.0.0.1:50881/#/ledger", waiting until "load"
+4 failed, 79 passed in 5.42s
