@@ -98,7 +98,8 @@ async def isolate_demo(request: Request, call_next):
 def led() -> Ledger:
     sid = _session.get()
     if sid is None: raise LedgerError("sesi demonstrasi tidak tersedia")
-    base = Path(os.environ.get("REVAL_DB", ROOT / "data" / "ledger.db"))
+    default_db = Path("/tmp/reval_npk/ledger.db") if os.environ.get("VERCEL") else ROOT / "data" / "ledger.db"
+    base = Path(os.environ.get("REVAL_DB", default_db))
     folder = base.parent / (base.stem + "_sessions")
     folder.mkdir(parents=True, exist_ok=True)
     global _SESSION_CLEANUP_AT
